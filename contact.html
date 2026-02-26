@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Lucky Immigration</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script>
+<script>emailjs.init("user_1i5CXfuROM2tXkUel");</script>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Lucky Immigration</div>
+  <ul id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="contact-page">
+  <h2>Contact Lucky Immigration</h2>
+  <p>Call us at <strong>98*******0</strong> or WhatsApp us directly:</p>
+  <button onclick="window.open('https://wa.me/98*******0')"><i class="fab fa-whatsapp"></i> WhatsApp Now</button>
+
+  <h3>Send Us a Message</h3>
+  <form id="contactForm">
+    <input type="text" name="user_name" placeholder="Your Name" required>
+    <input type="email" name="user_email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+  <p id="successMsg"></p>
+</section>
+
+<footer>
+  <p>Made By Sunveer<br>Lucky Immigration © 2026<br>All Rights Reserved</p>
+  <p><a href="about.html">Privacy Policy</a> | <a href="about.html">Terms & Conditions</a></p>
+</footer>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
